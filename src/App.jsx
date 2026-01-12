@@ -6,9 +6,9 @@ import UseEffectExample from './components/effect/UseEffectExample'
 const App = () => {
   return (
     <div className='min-h-screen bg-gray-800'>
-      {/* <Counter/> */}
+      <Counter/>
       {/* <Cart/> */}
-      <UseEffectExample/>
+      {/* <UseEffectExample/> */}
     </div>
   )
 }
